@@ -5,9 +5,3 @@
 [functions]
   node_bundler = "nft"
   included_files = ["entradas/*.csv", "estado.json", "saidas/**/kit.json"]
-
-[[redirects]]
-  from = "/api/rodar"
-  to = "/.netlify/functions/rodar"
-  status = 200
-  force = true

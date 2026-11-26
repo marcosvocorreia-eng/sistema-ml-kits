@@ -2,14 +2,20 @@ import { rodar } from "../../rodar.mjs";
 
 const cabecalhos = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" };
 
-export async function handler(event) {
-  if (event.httpMethod !== "POST") {
-    return { statusCode: 405, headers: { ...cabecalhos, Allow: "POST" }, body: JSON.stringify({ error: "Use POST para executar a rodada." }) };
+function json(status, payload, extras = {}) {
+  return new Response(JSON.stringify(payload), { status, headers: { ...cabecalhos, ...extras } });
+}
+
+export default async function handler(request) {
+  if (request.method !== "POST") {
+    return json(405, { error: "Use POST para executar a rodada." }, { Allow: "POST" });
   }
 
   try {
-    return { statusCode: 200, headers: cabecalhos, body: JSON.stringify(rodar()) };
+    return json(200, rodar());
   } catch (error) {
-    return { statusCode: 500, headers: cabecalhos, body: JSON.stringify({ status: "QUARENTENA", pronto_para_publicacao: false, error: error.message }) };
+    return json(500, { status: "QUARENTENA", pronto_para_publicacao: false, error: error.message });
   }
 }
+
+export const config = { path: "/api/rodar" };
