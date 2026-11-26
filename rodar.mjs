@@ -1,10 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { avaliarCandidato, lerCsv } from "../preparar-lote-csv.mjs";
-import { validarKit } from "../validar-gatekeeper.mjs";
+import { avaliarCandidato, lerCsv } from "./preparar-lote-csv.mjs";
+import { validarKit } from "./validar-gatekeeper.mjs";
 
-const root = fileURLToPath(new URL("../", import.meta.url));
+const root = fileURLToPath(new URL("./", import.meta.url));
 const aviso = "Este é um link de afiliado. Posso receber comissão pela compra.";
 const confirmarOferta = "Identifique o anúncio exato e confirme a elegibilidade e o link de afiliado na Central.";
 

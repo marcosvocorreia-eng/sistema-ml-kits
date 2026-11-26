@@ -40,8 +40,8 @@
       status.textContent = "Executando triagem, kit e Gatekeeper…";
       try {
         const resposta = await fetch("/api/rodar", { method: "POST" });
-        const dados = await resposta.json();
-        if (!resposta.ok) throw new Error(dados.error || `Erro HTTP ${resposta.status}`);
+        const dados = await resposta.json().catch(() => ({}));
+        if (!resposta.ok) throw new Error(dados.error || `POST /api/rodar retornou HTTP ${resposta.status}.`);
         status.textContent = `Gatekeeper ${dados.status} · Pronto para publicar: ${dados.pronto_para_publicacao ? "sim" : "não"}`;
         status.classList.toggle("erro", dados.status === "REPROVADO");
         saida.textContent = dados.resumo;
