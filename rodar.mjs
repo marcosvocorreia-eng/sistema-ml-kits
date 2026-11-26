@@ -4,7 +4,8 @@ import { fileURLToPath } from "node:url";
 import { avaliarCandidato, lerCsv } from "./preparar-lote-csv.mjs";
 import { validarKit } from "./validar-gatekeeper.mjs";
 
-const root = fileURLToPath(new URL("./", import.meta.url));
+const raizes = [fileURLToPath(new URL("./", import.meta.url)), fileURLToPath(new URL("../../", import.meta.url)), process.cwd(), process.env.LAMBDA_TASK_ROOT].filter(Boolean);
+const root = raizes.find(dir => fs.existsSync(path.join(dir, "estado.json"))) ?? raizes[0];
 const aviso = "Este é um link de afiliado. Posso receber comissão pela compra.";
 const confirmarOferta = "Identifique o anúncio exato e confirme a elegibilidade e o link de afiliado na Central.";
 
