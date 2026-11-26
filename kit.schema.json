@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KitReplicavelRodadaML",
+  "type": "object",
+  "required": [
+    "rodada_id",
+    "candidato_id",
+    "gerado_em",
+    "meta_semanal_brl",
+    "produto",
+    "predicao_e_risco",
+    "oferta_e_campanha_ml",
+    "video_morphix",
+    "distribuicao_multicanal",
+    "kit_replicavel",
+    "termometro_pos_publicacao",
+    "gatekeeper"
+  ],
+  "properties": {
+    "rodada_id": {
+      "type": "string"
+    },
+    "candidato_id": {
+      "type": "string"
+    },
+    "gerado_em": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "meta_semanal_brl": {
+      "type": "number"
+    },
+    "produto": {
+      "type": "object",
+      "required": [
+        "nome",
+        "tipo",
+        "vendedor",
+        "liberacao_aberta",
+        "preco_brl",
+        "comissao_pct",
+        "ganho_unidade_brl"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "minLength": 5
+        },
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "principal",
+            "consumivel_reposicao",
+            "isca_carrinho_24h"
+          ]
+        },
+        "vendedor": {
+          "type": "string",
+          "minLength": 2
+        },
+        "liberacao_aberta": {
+          "type": "boolean"
+        },
+        "preco_brl": {
+          "type": "number",
+          "minimum": 0
+        },
+        "comissao_pct": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ganho_unidade_brl": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "predicao_e_risco": {
+      "type": "object",
+      "required": [
+        "score_retorno",
+        "curva_vendas",
+        "aprovado_anti_modinha",
+        "janela_estimada_dias",
+        "gatilho_saida_definido",
+        "gatilho_saida"
+      ],
+      "properties": {
+        "score_retorno": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "curva_vendas": {
+          "type": "string",
+          "enum": [
+            "decolagem",
+            "janela_ativa",
+            "pico_curto",
+            "saturacao_queda"
+          ]
+        },
+        "aprovado_anti_modinha": {
+          "type": "boolean"
+        },
+        "janela_estimada_dias": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "gatilho_saida_definido": {
+          "type": "boolean"
+        },
+        "gatilho_saida": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "oferta_e_campanha_ml": {
+      "type": "object",
+      "required": [
+        "dor_concorrente",
+        "diferencial_oferta",
+        "mensagem_campanha_exclusiva",
+        "ficha_ml"
+      ],
+      "properties": {
+        "dor_concorrente": {
+          "type": "string",
+          "minLength": 5
+        },
+        "diferencial_oferta": {
+          "type": "string",
+          "minLength": 5
+        },
+        "mensagem_campanha_exclusiva": {
+          "type": "string",
+          "minLength": 10
+        },
+        "ficha_ml": {
+          "type": "object",
+          "required": [
+            "titulo",
+            "bullets",
+            "copy_conversao",
+            "transparencia_afiliado"
+          ],
+          "properties": {
+            "titulo": {
+              "type": "string",
+              "minLength": 10
+            },
+            "bullets": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 3
+            },
+            "copy_conversao": {
+              "type": "string",
+              "minLength": 10
+            },
+            "transparencia_afiliado": {
+              "type": "string",
+              "minLength": 10
+            }
+          }
+        }
+      }
+    },
+    "video_morphix": {
+      "type": "object",
+      "required": [
+        "ferramenta_url",
+        "formato",
+        "gancho_principal_0_3s",
+        "variacoes_gancho_0_3s",
+        "roteiro_completo",
+        "prompt_morphix"
+      ],
+      "properties": {
+        "ferramenta_url": {
+          "type": "string"
+        },
+        "formato": {
+          "type": "string"
+        },
+        "gancho_principal_0_3s": {
+          "type": "string",
+          "minLength": 5
+        },
+        "variacoes_gancho_0_3s": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "roteiro_completo": {
+          "type": "string",
+          "minLength": 20
+        },
+        "prompt_morphix": {
+          "type": "string",
+          "minLength": 20
+        }
+      }
+    },
+    "distribuicao_multicanal": {
+      "type": "object",
+      "required": [
+        "clips_ml",
+        "youtube_shorts_seo",
+        "reels_tiktok_dm"
+      ],
+      "properties": {
+        "clips_ml": {
+          "type": "string",
+          "minLength": 5
+        },
+        "youtube_shorts_seo": {
+          "type": "string",
+          "minLength": 5
+        },
+        "reels_tiktok_dm": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "kit_replicavel": {
+      "type": "object",
+      "required": [
+        "para_uso_proprio",
+        "para_repasse_terceiros",
+        "dos",
+        "donts"
+      ],
+      "properties": {
+        "para_uso_proprio": {
+          "type": "string",
+          "minLength": 10
+        },
+        "para_repasse_terceiros": {
+          "type": "string",
+          "minLength": 10
+        },
+        "dos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        },
+        "donts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 2
+        }
+      }
+    },
+    "termometro_pos_publicacao": {
+      "type": "object",
+      "required": [
+        "poucos_cliques",
+        "cliques_sem_venda",
+        "boa_conversao",
+        "queda_retencao"
+      ],
+      "properties": {
+        "poucos_cliques": {
+          "type": "string",
+          "minLength": 5
+        },
+        "cliques_sem_venda": {
+          "type": "string",
+          "minLength": 5
+        },
+        "boa_conversao": {
+          "type": "string",
+          "minLength": 5
+        },
+        "queda_retencao": {
+          "type": "string",
+          "minLength": 5
+        }
+      }
+    },
+    "gatekeeper": {
+      "type": "object",
+      "required": [
+        "status",
+        "pronto_para_publicacao",
+        "tentativas_autocorrecao",
+        "motivos",
+        "validado_em"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "PENDENTE",
+            "APROVADO",
+            "REPROVADO",
+            "QUARENTENA"
+          ]
+        },
+        "pronto_para_publicacao": {
+          "type": "boolean"
+        },
+        "tentativas_autocorrecao": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "motivos": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "validado_em": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

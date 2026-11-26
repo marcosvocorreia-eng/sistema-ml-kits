@@ -1,0 +1,3 @@
+candidato_id,produto,tipo_item,vendedor,liberacao_aberta,preco_brl,comissao_pct,ganho_unidade_brl,cliques_7d,vendas_7d,curva_vendas,aprovado_anti_modinha,dor_concorrente_2_3_estrelas,gatilho_saida
+cand-01,"Bobina Etiqueta Termica 50x30mm Compativel Niimbot B1 (Kit 3 Rolos)",consumivel_reposicao,"SUPRIMENTOS_ETQ_PRO",true,44.90,18.0,8.08,420,38,janela_ativa,true,"Comprador nao sabe se a bobina sem chip/sensor e de 50x30mm alinha sem falhar ou se descasca rapido em embalagem.",true
+cand-02,"Mini Luminaria LED Astronauta Projetor Galaxia Quarto",principal,"MODINHA_FLASH_STORE",true,59.90,12.0,7.19,190,6,pico_curto,false,"Efeito bonito nos primeiros dois dias mas perde graca rapido; foco em projecao fraca em ambiente claro.",false

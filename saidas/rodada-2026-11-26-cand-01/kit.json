@@ -1,0 +1,123 @@
+{
+  "rodada_id": "rodada-2026-11-26-cand-01",
+  "candidato_id": "cand-01",
+  "gerado_em": "2026-11-26T19:42:12.756Z",
+  "meta_semanal_brl": 1000,
+  "produto": {
+    "nome": "Bobina de Etiqueta Térmica 50 × 30 mm Compatível com Niimbot B1 (Kit 3 Rolos)",
+    "tipo": "consumivel_reposicao",
+    "vendedor": "SUPRIMENTOS_ETQ_PRO",
+    "liberacao_aberta": true,
+    "origem_liberacao": "Vendedor, liberação aberta e comissão informados no CSV. A busca na Central por SUPRIMENTOS_ETQ_PRO e Niimbot B1 50x30 não identificou o kit exato.",
+    "preco_brl": 44.9,
+    "comissao_pct": 18,
+    "ganho_unidade_brl": 8.08,
+    "checagem_oferta": {
+      "status": "nao_confirmada",
+      "fonte": "https://www.mercadolivre.com.br/afiliados/hub",
+      "resultado": "Vendedor, liberação aberta e comissão informados no CSV. A busca na Central por SUPRIMENTOS_ETQ_PRO e Niimbot B1 50x30 não identificou o kit exato.",
+      "consultada_em": "2026-11-26"
+    }
+  },
+  "predicao_e_risco": {
+    "score_retorno": 100,
+    "curva_vendas": "janela_ativa",
+    "aprovado_anti_modinha": true,
+    "gatilho_saida_definido": true,
+    "janela_estimada_dias": 7,
+    "cliques_7d": 420,
+    "vendas_7d": 38,
+    "conversao_pct": 9.05,
+    "vendas_para_meta": 124,
+    "gatilho_saida": "Pausar se a conversão ficar abaixo de 2,5% após 100 cliques em sete dias ou se o link perder elegibilidade.",
+    "origem_score": "Score preliminar da triagem do CSV. A amostra de sete dias não tem série comparativa para medir crescimento."
+  },
+  "oferta_e_campanha_ml": {
+    "dor_concorrente": "Comprador nao sabe se a bobina sem chip/sensor e de 50x30mm alinha sem falhar ou se descasca rapido em embalagem.",
+    "diferencial_oferta": "Checklist de compra e teste: medida, reconhecimento da bobina pela B1 e aderência na superfície de uso. Apresente o kit de três rolos como opção de reposição a quem já usa a impressora.",
+    "mensagem_campanha_exclusiva": "Olá, equipe SUPRIMENTOS_ETQ_PRO! Estou preparando um guia de reposição para usuários da Niimbot B1. Vocês podem confirmar a compatibilidade do kit de três rolos 50 × 30 mm, se há chip ou outro recurso de reconhecimento, quantas etiquetas vêm por rolo e em quais superfícies o adesivo foi testado? Se esse kit estiver aberto a afiliados, vocês têm interesse em uma Campanha Exclusiva com comissão diferenciada? Podem informar também o ID do anúncio elegível?",
+    "status_abordagem": "rascunho_nao_enviado",
+    "ficha_ml": {
+      "titulo": "Bobina Térmica 50 × 30 mm para Niimbot B1 | 3 Rolos",
+      "bullets": [
+        "Formato informado na entrada: etiquetas de 50 × 30 mm.",
+        "Kit informado na entrada: três rolos para reposição.",
+        "Compatibilidade declarada para Niimbot B1. Confira o reconhecimento da bobina no anúncio."
+      ],
+      "copy_conversao": "Antes de comprar o kit de reposição, confira a medida, a compatibilidade com a B1 e o reconhecimento da bobina. Confirme também quantas etiquetas vêm por rolo e se o adesivo serve para sua embalagem. Este é um link de afiliado. Posso receber comissão pela compra.",
+      "transparencia_afiliado": "Este é um link de afiliado. Posso receber comissão pela compra.",
+      "descricao": "Guia de compra para reposição na Niimbot B1. Compare medida, quantidade de etiquetas e reconhecimento da bobina. Para uso em caixas, confira a superfície indicada para o adesivo.",
+      "palavras_chave": [
+        "bobina térmica 50 × 30 mm",
+        "Niimbot B1",
+        "kit 3 rolos",
+        "etiquetas para organização"
+      ]
+    },
+    "referencia_concorrente": {
+      "fonte": "https://lista.mercadolivre.com.br/etiqueta-nimbot-b1-50x30",
+      "consultado_em": "2026-11-26",
+      "preco_observado_brl": 96.65,
+      "observacao": "Referência de composição. A oferta do CSV exige confirmação própria.",
+      "nome": "Kit 3 Rolos Papel Etiqueta Térmica B1/B21 Niimbot 50 × 30 mm"
+    }
+  },
+  "video_morphix": {
+    "ferramenta_url": "https://morphix.pro/",
+    "formato": "Vertical 9:16, 28 s, PT-BR",
+    "gancho_principal_0_3s": "50 por 30: essa bobina serve na sua B1?",
+    "variacoes_gancho_0_3s": [
+      "Sua B1 reconhece essa bobina de reposição?",
+      "50 × 30 na B1: o que conferir além da medida?"
+    ],
+    "roteiro_completo": "00–03 s | Visual: Gráfico de uma etiqueta com a medida 50 × 30 mm e um ponto de interrogação. Narração: 50 por 30: essa bobina serve na sua B1?\n03–11 s | Visual: Dois cartões com texto: medida e compatibilidade. Gráficos ilustrativos, sem imagem de interface. Narração: A medida é só a primeira checagem. Veja se o anúncio confirma compatibilidade com a Niimbot B1 e como o rolo é reconhecido.\n11–20 s | Visual: Três ícones de rolo e um desenho de caixa de papelão. Narração: Confira se o kit vem com três rolos. Se puder testar, imprima uma etiqueta e verifique o alinhamento e a aderência na sua embalagem.\n20–28 s | Visual: Checklist na tela e cartela de divulgação de afiliação. Narração: Confira os detalhes no anúncio. Este é um link de afiliado. Posso receber comissão pela compra.",
+    "prompt_morphix": "Crie um vídeo vertical 9:16 de 28 segundos em português do Brasil. Use narração natural, cortes a cada 2 a 3 segundos e legendas grandes. Use gráficos originais, identificados como ilustração. Não invente telas de aplicativo, renderização do produto, resultado de teste, chip, adesão garantida, preço ou desconto. Mostre a transparência de afiliação na fala e na cartela final.\n\n00–03 s | Visual: Gráfico de uma etiqueta com a medida 50 × 30 mm e um ponto de interrogação. Narração: 50 por 30: essa bobina serve na sua B1?\n03–11 s | Visual: Dois cartões com texto: medida e compatibilidade. Gráficos ilustrativos, sem imagem de interface. Narração: A medida é só a primeira checagem. Veja se o anúncio confirma compatibilidade com a Niimbot B1 e como o rolo é reconhecido.\n11–20 s | Visual: Três ícones de rolo e um desenho de caixa de papelão. Narração: Confira se o kit vem com três rolos. Se puder testar, imprima uma etiqueta e verifique o alinhamento e a aderência na sua embalagem.\n20–28 s | Visual: Checklist na tela e cartela de divulgação de afiliação. Narração: Confira os detalhes no anúncio. Este é um link de afiliado. Posso receber comissão pela compra."
+  },
+  "distribuicao_multicanal": {
+    "clips_ml": "Título: Bobina 50 × 30 mm para B1: o que conferir. Copy: confira reconhecimento, medida e quantidade de rolos antes de comprar. Veja a oferta vinculada após confirmar o anúncio. Este é um link de afiliado. Posso receber comissão pela compra.",
+    "youtube_shorts_seo": "Título: Bobina 50 × 30 mm serve na Niimbot B1? Descrição: veja o que conferir antes de comprar reposição e onde encontrar a oferta verificada na área de links do perfil. Este é um link de afiliado. Posso receber comissão pela compra.",
+    "reels_tiktok_dm": "Legenda: sua B1 reconhece essa bobina? Salve o checklist. Onde houver Direct, comente BOBINA para receber a oferta verificada. Este é um link de afiliado. Posso receber comissão pela compra. Mensagem de Direct: aqui está a oferta de reposição que conferi. Confira se o anúncio identifica seu modelo. Este é um link de afiliado. Posso receber comissão pela compra."
+  },
+  "kit_replicavel": {
+    "para_uso_proprio": "Confirme a oferta, o ID do anúncio e as características com a Central ou com o vendedor. Gere seu link para o anúncio exato, produza e confira o vídeo e adapte o CTA por canal.",
+    "para_repasse_terceiros": "Repasse o roteiro, ganchos, ficha e checklist. Cada parceiro localiza a oferta confirmada e gera seu próprio link de afiliado. Acompanha-se o resultado por canal e por gancho.",
+    "dos": [
+      "Mostre a medida declarada e diferencie compatibilidade com o modelo de reconhecimento da bobina.",
+      "Inclua o aviso de possível comissão em cada peça com CTA e use o link próprio para o anúncio exato."
+    ],
+    "donts": [
+      "Evite afirmar que o rolo usa ou dispensa chip enquanto o vendedor não confirmar.",
+      "Evite prometer aderência, encaixe universal, preço fixo ou teste que não foi realizado."
+    ]
+  },
+  "termometro_pos_publicacao": {
+    "poucos_cliques": "Em 48 h, compare retenção nos primeiros 3 s e cliques por mil visualizações por canal. Teste uma abertura alternativa se o gancho tiver desempenho inferior.",
+    "cliques_sem_venda": "Após 100 cliques rastreados sem venda atribuída, revise compatibilidade, preço vigente, frete e se o link aponta para o anúncio correto.",
+    "boa_conversao": "Depois de 7 dias, compare vendas atribuídas, comissão aprovada e ganho por 100 cliques. Escale somente se a elegibilidade e o ganho unitário se mantiverem.",
+    "queda_retencao": "Se cair a retenção inicial, teste outro gancho. Se a conversão ficar abaixo de 2,5% após 100 cliques em 7 dias, ou se o link perder elegibilidade, pause e revise."
+  },
+  "operacao_execucao": {
+    "validacao_kit": "APROVADO",
+    "render_morphix": "pendente",
+    "publicacao": "bloqueada",
+    "bloqueios_publicacao": [
+      "Confirme a URL ou o ID da oferta de três rolos da SUPRIMENTOS_ETQ_PRO e gere o link de afiliado para esse anúncio."
+    ]
+  },
+  "gatekeeper": {
+    "status": "APROVADO",
+    "pronto_para_publicacao": false,
+    "tentativas_autocorrecao": 0,
+    "motivos": [
+      "O kit passou nas checagens do Gatekeeper",
+      "Confirme a URL ou o ID da oferta de três rolos da SUPRIMENTOS_ETQ_PRO e gere o link de afiliado para esse anúncio."
+    ],
+    "validado_em": "2026-11-26T19:59:55.762Z"
+  },
+  "pendencias": [
+    "Confirme a URL ou o ID da oferta de três rolos da SUPRIMENTOS_ETQ_PRO e gere o link de afiliado para esse anúncio.",
+    "Confirme com o vendedor reconhecimento da bobina, quantidade de etiquetas por rolo e superfícies indicadas. A dor foi fornecida no CSV, sem vínculo para as avaliações.",
+    "Score preliminar da triagem do CSV. A amostra de sete dias não tem série comparativa para medir crescimento."
+  ],
+  "atualizado_em": "2026-11-26T19:48:04.5231477Z"
+}

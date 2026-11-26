@@ -1,0 +1,104 @@
+{
+  "versao": 1,
+  "rodada": "2026-11-26-hieha-4000a",
+  "rodada_id": "2026-11-26-hieha-4000a",
+  "modo_execucao": "AUTOMATICO_COM_GATEKEEPER",
+  "meta_semanal_brl": 1000,
+  "produto": {
+    "nome": "Auxiliar de Partida Hieha 4000 A com Compressor 150 PSI",
+    "anuncio_id": "MLB5042692899",
+    "variante": "Preto",
+    "vendedor": "Hieha shop",
+    "url": "https://www.mercadolivre.com.br/hieha-auxiliar-partida-automotiva-4000a-compressor-150-psi/up/MLBU4672305827?pdp_filters=item_id%3AMLB5042692899",
+    "link_afiliado": "https://meli.la/1z2GMEX",
+    "elegibilidade": "Link da oferta específica gerado no Ganhos Extras na checagem de 26/11/2026; comissão condicionada à venda elegível."
+  },
+  "metricas_preditivas": {
+    "score_retorno": 75,
+    "notas": {
+      "economia": 27,
+      "tracao": 16,
+      "brecha": 10,
+      "acesso": 13,
+      "engenharia": 9
+    },
+    "aprovado_anti_modinha": true,
+    "curva_vendas": "janela_ativa",
+    "gatilho_saida_definido": true
+  },
+  "status": "concluida",
+  "etapa_atual": "concluida",
+  "etapas_concluidas": [
+    "skill_1_predicao",
+    "skill_2_oferta_campanha",
+    "skill_3_video_morphix",
+    "skill_4_kit_multicanal",
+    "validacao_gatekeeper"
+  ],
+  "etapa_concluida": 4,
+  "proxima_etapa": null,
+  "artefatos": {
+    "radar": "01-radar.md",
+    "oferta": "02-oferta.md",
+    "video": "03-video.md",
+    "kit": "kit.md",
+    "kit_json": "kit.json"
+  },
+  "revisao": 1,
+  "gatekeeper": {
+    "status": "APROVADO",
+    "pronto_para_publicacao": true,
+    "corte_score_minimo": 75,
+    "motivos": [
+      {
+        "criterio": "score_minimo",
+        "status": "APROVADO",
+        "motivo": "75/100. Soma de 27, 16, 10, 13 e 9."
+      },
+      {
+        "criterio": "anti_modinha",
+        "status": "APROVADO",
+        "motivo": "Calibragem de pneus e partida auxiliar atendem necessidades recorrentes, embora o equipamento seja um bem durável e não gere recompra recorrente demonstrada."
+      },
+      {
+        "criterio": "curva_demanda",
+        "status": "APROVADO",
+        "motivo": "Janela ativa para teste de 7 dias. A Black Friday pode explicar parte da atividade. O produto é estabelecido e as evidências não demonstram aceleração sustentada."
+      },
+      {
+        "criterio": "sinal_saida",
+        "status": "APROVADO",
+        "motivo": "Pausar se a comissão estimada ficar abaixo de R$ 25, se o link perder elegibilidade ou após 100 cliques rastreados sem pedido atribuído. Reavaliar após sete dias."
+      },
+      {
+        "criterio": "oferta_e_dor",
+        "status": "APROVADO",
+        "motivo": "Dor de recarga documentada nos dois anuncios. Oferta, ficha e abordagem completas."
+      },
+      {
+        "criterio": "pacote_morphix",
+        "status": "APROVADO",
+        "motivo": "Roteiro de 28 segundos, tres ganchos e prompt. Render pendente."
+      },
+      {
+        "criterio": "multicanal_e_kit",
+        "status": "APROVADO",
+        "motivo": "Tres canais, repasse, regras de uso e termometro completos, sem placeholders."
+      },
+      {
+        "criterio": "conformidade",
+        "status": "APROVADO",
+        "motivo": "Aviso de comissao nos CTAs. Sem preco fixo ou promessa enganosa. Economia conferida."
+      }
+    ],
+    "tentativas_autocorrecao": 1,
+    "historico_autocorrecao": [
+      "Corrigido falso positivo na leitura das chaves estruturais do JSON."
+    ]
+  },
+  "validacao_automatica": "APROVADO",
+  "pronto_para_publicacao": true,
+  "publicado": false,
+  "agente_responsavel": "agente-validador-gatekeeper",
+  "bloqueio": null
+}

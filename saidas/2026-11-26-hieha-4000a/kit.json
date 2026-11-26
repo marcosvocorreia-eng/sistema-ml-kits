@@ -1,0 +1,280 @@
+{
+  "versao": 1,
+  "rodada_id": "2026-11-26-hieha-4000a",
+  "rodada": "2026-11-26-hieha-4000a",
+  "revisao": 1,
+  "modo_execucao": "AUTOMATICO_COM_GATEKEEPER",
+  "produto": {
+    "nome": "Auxiliar de Partida Hieha 4000 A com Compressor 150 PSI",
+    "anuncio_id": "MLB5042692899",
+    "variante": "Preto",
+    "vendedor": "Hieha shop",
+    "url": "https://www.mercadolivre.com.br/hieha-auxiliar-partida-automotiva-4000a-compressor-150-psi/up/MLBU4672305827?pdp_filters=item_id%3AMLB5042692899",
+    "link_afiliado": "https://meli.la/1z2GMEX",
+    "elegibilidade": "Link da oferta específica gerado no Ganhos Extras na checagem de 26/11/2026; comissão condicionada à venda elegível."
+  },
+  "metricas_preditivas": {
+    "score_retorno": 75,
+    "notas": {
+      "economia": 27,
+      "tracao": 16,
+      "brecha": 10,
+      "acesso": 13,
+      "engenharia": 9
+    },
+    "aprovado_anti_modinha": true,
+    "curva_vendas": "janela_ativa",
+    "gatilho_saida_definido": true
+  },
+  "radar": {
+    "metricas_preditivas": {
+      "score_retorno": 75,
+      "notas": {
+        "economia": 27,
+        "tracao": 16,
+        "brecha": 10,
+        "acesso": 13,
+        "engenharia": 9
+      },
+      "aprovado_anti_modinha": true,
+      "curva_vendas": "janela_ativa",
+      "gatilho_saida_definido": true
+    },
+    "preco_brl": 387.99,
+    "taxa_percentual": 20,
+    "comissao_estimada_brl": 77.6,
+    "meta_semanal_brl": 1000,
+    "vendas_validas_para_meta": 13,
+    "risco_queda": "moderado",
+    "janela_dias": 7,
+    "previsao": "Janela ativa para teste de 7 dias. A Black Friday pode explicar parte da atividade. O produto é estabelecido e as evidências não demonstram aceleração sustentada.",
+    "anti_modinha": "Calibragem de pneus e partida auxiliar atendem necessidades recorrentes, embora o equipamento seja um bem durável e não gere recompra recorrente demonstrada.",
+    "tracao": "Quatro perguntas distintas tiveram respostas datadas de 23/11, ante as respostas anteriores em 04/11. Havia uma avaliação de três dias e três Clips visíveis. A cobertura total de criadores é desconhecida.",
+    "gatilho_saida": "Pausar se a comissão estimada ficar abaixo de R$ 25, se o link perder elegibilidade ou após 100 cliques rastreados sem pedido atribuído. Reavaliar após sete dias.",
+    "reserva": "Vigomot, R$ 359,28 a 16%, R$ 57,48 estimados e 18 vendas para a meta. Duas respostas recentes e um Clip visível, com evidência de aceleração insuficiente para substituir o escolhido."
+  },
+  "oferta": {
+    "concorrente": "Vigomot com compressor integrado, a R$ 359,28 na checagem anterior da mesma data. O anúncio detalha o conteúdo da caixa.",
+    "dor": "Recarga e retenção de carga. No anúncio Vigomot, a resposta datada de 24/11 aborda a perda de carga após armazenamento, além da função de carregar celular. No Hieha, duas perguntas com respostas de 23/11 pedem esclarecimento sobre como recarregar o equipamento e se acompanha carregador. A compatibilidade com o motor é uma segunda objeção observada no Hieha.",
+    "diferencial": "Guia de compra que torna explícita a diferença entre cabo de recarga e adaptador de tomada, orienta a conferir tensão e motor no manual e distingue o limite do compressor da pressão indicada para o pneu.",
+    "campanha_exclusiva": {
+      "aplicavel": true,
+      "status": "rascunho_nao_enviado",
+      "mensagem": "Olá, equipe Hieha shop! Estou preparando um vídeo curto sobre a compatibilidade, a recarga e o conteúdo do kit Hieha 4000 A do anúncio MLB5042692899. Vocês têm abertura para uma Campanha Exclusiva com comissão diferenciada ou trabalham com amostras? Podem confirmar a versão do manual, se acompanha adaptador de tomada e as condições de garantia do vendedor?"
+    },
+    "ficha": {
+      "titulo": "Auxiliar de Partida Hieha 4000 A com Compressor 150 PSI",
+      "gancho_vitrine": "Serve no seu carro? Confira os 12 V e a compatibilidade do motor.",
+      "descricao": "Guia de compra do Hieha preto com auxiliar de partida, compressor portátil e lanterna LED. Confira os limites de compatibilidade no manual do aparelho e a pressão do pneu nas orientações do fabricante do veículo.",
+      "beneficios": [
+        "Compressor e auxiliar de partida no mesmo aparelho",
+        "Lanterna LED e estojo para transporte"
+      ],
+      "especificacoes": [
+        "Pico anunciado de 4.000 A",
+        "Aplicação em veículos de 12 V compatíveis",
+        "Compressor de até 150 PSI",
+        "Bateria interna de 15.000 mAh"
+      ],
+      "embalagem": "O anúncio lista aparelho, cabo de partida, cabo de recarga, acessórios, estojo e manual.",
+      "duvidas": [
+        "Serve no meu carro? Confira 12 V e o motor no manual do produto.",
+        "150 PSI é a pressão do pneu? É o limite anunciado do compressor. Siga a indicação do veículo.",
+        "Acompanha adaptador de tomada? A oferta lista cabo de recarga. Confirme o adaptador na oferta antes de comprar."
+      ],
+      "palavras_chave": [
+        "auxiliar de partida 12 V",
+        "Hieha 4000 A",
+        "compressor portátil automotivo",
+        "calibrador de pneus"
+      ],
+      "cta": "Confira o anúncio, a compatibilidade e o preço vigente. Posso receber comissão pela compra."
+    },
+    "evidencias_dor": [
+      "https://produto.mercadolivre.com.br/noindex/questions/MLB7384689848?scroll_to_question=1&new_version=true&modal=false",
+      "https://produto.mercadolivre.com.br/noindex/questions/MLB5042692899?scroll_to_question=1&new_version=true&modal=false"
+    ]
+  },
+  "video": {
+    "destino": "https://morphix.pro/video",
+    "formato": "9:16",
+    "duracao_segundos": 28,
+    "status": "prompt_pronto",
+    "render_status": "Render não gerado. Em 26/11 o Morphix exigiu upgrade para Wan 3.0 e Wan 3.0 Prime. A rodada solicitou roteiro e prompt.",
+    "ganchos": {
+      "principal_0a3s": "Quatro mil amperes: serve no seu carro?",
+      "variacao_1_0a3s": "Seu carro é 12 volts? Confira o motor também.",
+      "variacao_2_0a3s": "150 PSI é a pressão certa para o seu pneu?"
+    },
+    "roteiro": [
+      {
+        "tempo": "00–03 s",
+        "visual": "Ícone de bateria e cartão 4.000 A de pico.",
+        "narracao": "Quatro mil amperes: serve no seu carro?"
+      },
+      {
+        "tempo": "03–10 s",
+        "visual": "Cartões 12 V e manual do motor.",
+        "narracao": "Confira se o veículo é doze volts e se o manual indica compatibilidade com seu motor."
+      },
+      {
+        "tempo": "10–19 s",
+        "visual": "Dois cartões, limite do compressor e pressão do pneu.",
+        "narracao": "O compressor vai até cento e cinquenta PSI. No pneu, siga a pressão indicada pelo fabricante do carro."
+      },
+      {
+        "tempo": "19–24 s",
+        "visual": "Ícones de cabo e tomada com os textos CABO NO KIT e CONFIRA O ADAPTADOR.",
+        "narracao": "O kit lista cabo de recarga. Confira se inclui adaptador de tomada."
+      },
+      {
+        "tempo": "24–28 s",
+        "visual": "Cartela com aviso POSSO RECEBER COMISSÃO.",
+        "narracao": "Confira o anúncio. Posso receber comissão pela compra."
+      }
+    ],
+    "prompt": "Crie um vídeo vertical 9:16 de 28 s, em português do Brasil, com cortes em torno de 2,5 s. Use gráficos vetoriais ilustrativos originais, fundo grafite e legendas grandes em amarelo e branco no centro inferior. Use narração clara. Evite teste simulado, representação falsa do modelo, manipulação de cabos, valores promocionais, depoimentos ou garantia não confirmada.\n00–03 s | Visual: Ícone de bateria e cartão 4.000 A de pico. Narração: Quatro mil amperes: serve no seu carro?\n03–10 s | Visual: Cartões 12 V e manual do motor. Narração: Confira se o veículo é doze volts e se o manual indica compatibilidade com seu motor.\n10–19 s | Visual: Dois cartões, limite do compressor e pressão do pneu. Narração: O compressor vai até cento e cinquenta PSI. No pneu, siga a pressão indicada pelo fabricante do carro.\n19–24 s | Visual: Ícones de cabo e tomada com os textos CABO NO KIT e CONFIRA O ADAPTADOR. Narração: O kit lista cabo de recarga. Confira se inclui adaptador de tomada.\n24–28 s | Visual: Cartela com aviso POSSO RECEBER COMISSÃO. Narração: Confira o anúncio. Posso receber comissão pela compra."
+  },
+  "canais": {
+    "clips_ml": {
+      "titulo": "Hieha 4000 A: serve no seu carro?",
+      "copy": "Confira os 12 V e a compatibilidade do motor. Veja o produto vinculado. Posso receber comissão pela compra.",
+      "vinculo": "Vincular MLB5042692899 na interface do canal se a conta aceitar a oferta."
+    },
+    "youtube_shorts": {
+      "titulo_seo": "Hieha 4000 A serve em carro 12 V? O que conferir",
+      "descricao": "Entenda o limite do compressor e descubra o que conferir antes da compra. Consulte o link de afiliado na área de links do perfil. Posso receber comissão pela compra."
+    },
+    "reels_tiktok": {
+      "legenda": "Seu carro é 12 V? Veja o que conferir no manual. Comente 12V para receber o anúncio quando o Direct estiver disponível. Posso receber comissão pela compra.",
+      "palavra_chave_dm": "12V",
+      "resposta_dm": "Aqui está o Hieha do vídeo. Confira a versão e o frete antes de comprar. Posso receber comissão pela compra.",
+      "alternativa_manual": "Responder manualmente no Direct com o link próprio e o mesmo aviso de afiliação, de acordo com os recursos e as permissões do canal."
+    }
+  },
+  "replicacao": {
+    "dos": [
+      "Confirme o ID MLB5042692899, cor preta e o vendedor antes de gravar.",
+      "Use o seu próprio link de afiliado, gerado na Central para o anúncio exato, no perfil ou na mensagem privada.",
+      "Use gráficos originais, destaque 12 V, pressão de referência do veículo e o aviso de comissão."
+    ],
+    "donts": [
+      "Evite prometer partida universal, garantia, adaptador de tomada ou desempenho não verificado.",
+      "Evite apresentar 150 PSI como pressão indicada para um pneu.",
+      "Evite copiar vídeos de terceiros ou prometer preço fixo, desconto ou entrega."
+    ],
+    "repasse": "Use o Hieha preto MLB5042692899. Grave o checklist de tensão, motor e pressão. Gere seu link próprio para esse item e inclua o aviso de comissão. Confira as informações do vendedor antes de distribuir."
+  },
+  "termometro": {
+    "em_48_horas": "Compare retenção nos primeiros 3 segundos, cliques por mil visualizações e dúvidas repetidas por canal. Ajuste o gancho se a retenção inicial for ruim.",
+    "em_7_dias": "Compare pedidos atribuídos e comissão aprovada por 100 cliques. Separe vendas diretas das demais somente se o painel distinguir. Se houver cliques e perguntas sem pedidos, reveja a compatibilidade e a oferta.",
+    "escalar": "Escalar o gancho com vendas válidas e comissão unitária estimada de pelo menos R$ 25, se a oferta continuar elegível.",
+    "pausar": "Pausar se a comissão estimada ficar abaixo de R$ 25, se o link perder elegibilidade ou após 100 cliques rastreados sem pedido atribuído. Reavaliar após sete dias."
+  },
+  "fontes": [
+    {
+      "url": "https://www.mercadolivre.com.br/afiliados/hub",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Observação da sessão autenticada de 26/11: R$ 387,99, 20% no Ganhos Extras e link gerado para o item exato."
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/noindex/questions/MLB5042692899?scroll_to_question=1&new_version=true&modal=false",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Quatro perguntas distintas com respostas datadas de 23/11 e respostas anteriores em 04/11. Dúvidas sobre recarga, itens inclusos e compatibilidade."
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/hieha-auxiliar-partida-automotiva-4000a-compressor-150-psi/up/MLBU4672305827?pdp_filters=item_id%3AMLB5042692899",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Anúncio consultado na sessão anterior na mesma data: três Clips visíveis, avaliação recente e descrição do kit. Campo de garantia do vendedor requer esclarecimento."
+    },
+    {
+      "url": "https://tendencias.mercadolivre.com.br/",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Compressor ar apareceu entre as buscas com maior crescimento na checagem anterior da mesma data. É um sinal de categoria."
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/mais-vendidos",
+      "data_consulta": "2026-11-26",
+      "evidencia": "VERUNTO VER-B15 observado no ranking de Acessórios para Veículos. O ranking não estabelece a posição do Hieha."
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/pagina/fgp6btkh",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Loja do vendedor aberta nesta rodada, com oferta de mesmo título a R$ 387,99."
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/vigomot-auxiliar-de-partida-portatil-compressor-ar-carro/up/MLBU4690640736?pdp_filters=item_id%3AMLB7384689848",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Concorrente Vigomot a R$ 359,28 no painel na checagem de 26/11, com itens inclusos detalhados e um Clip visível."
+    },
+    {
+      "url": "https://hieha.com/products/4000a-car-jump-starter",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Fabricante confirma 12 V, 4.000 A de pico, 150 PSI de limite do compressor e 15.000 mAh para o modelo."
+    },
+    {
+      "url": "https://www.mercadolivre.com.br/l/primeiros-passos-perguntas-frequentes-para-afiliados",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Regras de elegibilidade e efeitos de devoluções e cancelamentos sobre comissões."
+    },
+    {
+      "url": "https://produto.mercadolivre.com.br/noindex/questions/MLB7384689848?scroll_to_question=1&new_version=true&modal=false",
+      "data_consulta": "2026-11-26",
+      "evidencia": "Pergunta pública do concorrente sobre carregar celular e perda de carga do aparelho armazenado, com resposta datada de 24/11."
+    }
+  ],
+  "validacao_automatica": "APROVADO",
+  "pronto_para_publicacao": true,
+  "gatekeeper": {
+    "status": "APROVADO",
+    "pronto_para_publicacao": true,
+    "corte_score_minimo": 75,
+    "motivos": [
+      {
+        "criterio": "score_minimo",
+        "status": "APROVADO",
+        "motivo": "75/100. Soma de 27, 16, 10, 13 e 9."
+      },
+      {
+        "criterio": "anti_modinha",
+        "status": "APROVADO",
+        "motivo": "Calibragem de pneus e partida auxiliar atendem necessidades recorrentes, embora o equipamento seja um bem durável e não gere recompra recorrente demonstrada."
+      },
+      {
+        "criterio": "curva_demanda",
+        "status": "APROVADO",
+        "motivo": "Janela ativa para teste de 7 dias. A Black Friday pode explicar parte da atividade. O produto é estabelecido e as evidências não demonstram aceleração sustentada."
+      },
+      {
+        "criterio": "sinal_saida",
+        "status": "APROVADO",
+        "motivo": "Pausar se a comissão estimada ficar abaixo de R$ 25, se o link perder elegibilidade ou após 100 cliques rastreados sem pedido atribuído. Reavaliar após sete dias."
+      },
+      {
+        "criterio": "oferta_e_dor",
+        "status": "APROVADO",
+        "motivo": "Dor de recarga documentada nos dois anuncios. Oferta, ficha e abordagem completas."
+      },
+      {
+        "criterio": "pacote_morphix",
+        "status": "APROVADO",
+        "motivo": "Roteiro de 28 segundos, tres ganchos e prompt. Render pendente."
+      },
+      {
+        "criterio": "multicanal_e_kit",
+        "status": "APROVADO",
+        "motivo": "Tres canais, repasse, regras de uso e termometro completos, sem placeholders."
+      },
+      {
+        "criterio": "conformidade",
+        "status": "APROVADO",
+        "motivo": "Aviso de comissao nos CTAs. Sem preco fixo ou promessa enganosa. Economia conferida."
+      }
+    ],
+    "tentativas_autocorrecao": 1,
+    "historico_autocorrecao": [
+      "Corrigido falso positivo na leitura das chaves estruturais do JSON."
+    ]
+  },
+  "publicado": false
+}

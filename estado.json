@@ -1,0 +1,92 @@
+{
+  "modo_execucao": "AUTOMATICO_COM_GATEKEEPER",
+  "corte_score_minimo": 75,
+  "rodada_ativa": {
+    "rodada_id": "rodada-2026-11-26-cand-01",
+    "criado_em": "2026-11-26T19:39:40.294Z",
+    "agente_responsavel": "agente-validador-gatekeeper",
+    "etapa_atual": "concluida",
+    "etapas_concluidas": [
+      "skill_1_predicao",
+      "skill_2_oferta_campanha",
+      "skill_3_video_morphix",
+      "skill_4_kit_multicanal",
+      "validacao_gatekeeper"
+    ],
+    "arquivos_entrada_usados": [
+      "entradas\\candidatos.csv"
+    ],
+    "arquivos_saida": {
+      "diretorio": "saidas/rodada-2026-11-26-cand-01",
+      "kit_json": "saidas/rodada-2026-11-26-cand-01/kit.json",
+      "kit_md": "saidas/rodada-2026-11-26-cand-01/kit.md"
+    },
+    "produto": {
+      "nome": "Bobina Etiqueta Termica 50x30mm Compativel Niimbot B1 (Kit 3 Rolos)",
+      "tipo": "consumivel_reposicao",
+      "vendedor_ou_origem": "SUPRIMENTOS_ETQ_PRO",
+      "liberacao_aberta": true,
+      "comissao_estimada_pct": 18,
+      "ganho_estimado_unidade_brl": 8.08,
+      "checagem_oferta": {
+        "status": "nao_confirmada",
+        "fonte": "https://www.mercadolivre.com.br/afiliados/hub",
+        "resultado": "Vendedor, liberação aberta e comissão informados no CSV. A busca na Central por SUPRIMENTOS_ETQ_PRO e Niimbot B1 50x30 não identificou o kit exato.",
+        "consultada_em": "2026-11-26"
+      }
+    },
+    "metricas_preditivas": {
+      "score_retorno": 100,
+      "curva_vendas": "janela_ativa",
+      "aprovado_anti_modinha": true,
+      "gatilho_saida_definido": true,
+      "origem_score": "Score preliminar da triagem do CSV. A amostra de sete dias não tem série comparativa para medir crescimento.",
+      "cliques_7d": 420,
+      "vendas_7d": 38,
+      "conversao_pct": 9.05,
+      "vendas_para_meta": 124
+    },
+    "operacao_execucao": {
+      "validacao_kit": "APROVADO",
+      "render_morphix": "pendente",
+      "publicacao": "bloqueada",
+      "bloqueios_publicacao": [
+        "Confirme a URL ou o ID da oferta de três rolos da SUPRIMENTOS_ETQ_PRO e gere o link de afiliado para esse anúncio."
+      ]
+    },
+    "gatekeeper": {
+      "status": "APROVADO",
+      "pronto_para_publicacao": false,
+      "tentativas_autocorrecao": 0,
+      "motivos": [
+        "O kit passou nas checagens do Gatekeeper",
+        "Confirme a URL ou o ID da oferta de três rolos da SUPRIMENTOS_ETQ_PRO e gere o link de afiliado para esse anúncio."
+      ],
+      "validado_em": "2026-11-26T19:59:55.762Z"
+    },
+    "candidato_id": "cand-01"
+  },
+  "atualizado_em": "2026-11-26T19:59:55.762Z",
+  "meta_semanal_brl": 1000,
+  "triagem_lote": {
+    "arquivo_origem": "entradas\\candidatos.csv",
+    "processado_em": "2026-11-26T19:39:40.294Z",
+    "total_avaliados": 2,
+    "total_aprovados": 1,
+    "total_descartados": 1,
+    "fila_aprovados": [],
+    "descartados": [
+      {
+        "candidato_id": "cand-02",
+        "produto": "Mini Luminaria LED Astronauta Projetor Galaxia Quarto",
+        "score_preliminar": 63,
+        "motivos_rejeicao": [
+          "aprovado_anti_modinha=false",
+          "curva_vendas='pico_curto' invalida",
+          "gatilho_saida=false",
+          "score_preliminar=63 < 75"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema ML Kits — Execução Automática</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; background: #111; color: #f4f4f5; }
+    button { background: #22c55e; color: #052e16; border: 0; padding: 12px 18px; font-weight: 700; border-radius: 8px; cursor: pointer; font-size: 16px; }
+    button:disabled { opacity: 0.6; cursor: wait; }
+    .box { background: #18181b; border: 1px solid #27272a; border-radius: 8px; padding: 16px; margin-top: 16px; white-space: pre-wrap; font-size: 14px; line-height: 1.5; }
+    .status { font-weight: 700; color: #4ade80; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Sistema ML Kits — Automação</h2>
+  <p>Meta: R$ 1.000/semana • Validação automática via Gatekeeper</p>
+  <button id="btnRodar" onclick="executarRodada()">Rodar Agora</button>
+  <div id="status" class="status">Iniciando execução automática...</div>
+  <div id="saida" class="box">Aguardando resposta da rodada...</div>
+
+  <script>
+    async function executarRodada() {
+      const btn = document.getElementById("btnRodar");
+      const status = document.getElementById("status");
+      const saida = document.getElementById("saida");
+      btn.disabled = true;
+      status.textContent = "Executando triagem, kit e Gatekeeper...";
+      try {
+        const res = await fetch("/api/rodar", { method: "POST" });
+        const dados = await res.json();
+        status.textContent = `Status Gatekeeper: ${dados.status} | Pronto para publicar: ${dados.pronto_para_publicacao}`;
+        saida.textContent = dados.resumo || JSON.stringify(dados, null, 2);
+      } catch (err) {
+        status.textContent = "Erro ao executar rodada";
+        saida.textContent = String(err);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    window.addEventListener("load", executarRodada);
+  </script>
+</body>
+</html>
