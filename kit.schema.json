@@ -2,11 +2,14 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "KitReplicavelRodadaML",
   "type": "object",
+  "anyOf": [
+    { "required": ["meta_mensal_brl"] },
+    { "required": ["meta_semanal_brl"] }
+  ],
   "required": [
     "rodada_id",
     "candidato_id",
     "gerado_em",
-    "meta_semanal_brl",
     "produto",
     "predicao_e_risco",
     "oferta_e_campanha_ml",
@@ -27,8 +30,12 @@
       "type": "string",
       "format": "date-time"
     },
-    "meta_semanal_brl": {
+    "meta_mensal_brl": {
       "type": "number"
+    },
+    "meta_semanal_brl": {
+      "type": "number",
+      "description": "Legado: kits gerados antes de 2026-11-28, quando a meta era semanal."
     },
     "produto": {
       "type": "object",

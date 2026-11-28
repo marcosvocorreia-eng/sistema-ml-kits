@@ -159,7 +159,7 @@ function executar() {
     : {
         versao_schema: "1.0.0",
         modo_execucao: "AUTOMATICO_COM_GATEKEEPER",
-        meta_semanal_brl: 1000,
+        meta_mensal_brl: 1000,
         corte_score_minimo: 75,
         atualizado_em: agora,
         rodada_ativa: null,

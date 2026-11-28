@@ -37,7 +37,7 @@ function criarRascunho(candidato, meta, agora) {
     rodada_id: `rodada-${agora.slice(0, 10)}-${dados.candidato_id}`,
     candidato_id: dados.candidato_id,
     gerado_em: agora,
-    meta_semanal_brl: meta,
+    meta_mensal_brl: meta,
     produto: {
       nome, tipo: candidato.tipo_item, vendedor: dados.vendedor,
       liberacao_aberta: candidato.liberacao_aberta,
@@ -96,13 +96,13 @@ export function rodar() {
   if (!csv) throw new Error("Nenhum CSV de candidatos foi encontrado em entradas/.");
 
   const corte = estado.corte_score_minimo ?? 75;
-  const meta = estado.meta_semanal_brl ?? 1000;
+  const meta = estado.meta_mensal_brl ?? 1000;
   const avaliados = lerCsv(path.join(root, csv)).map(row => avaliarCandidato(row, corte));
   const aprovados = avaliados.filter(x => x.aceito).sort((a, b) => b.score_preliminar - a.score_preliminar);
   const descartados = avaliados.filter(x => !x.aceito).map(x => ({
     candidato_id: x.dados_brutos.candidato_id, score: x.score_preliminar, motivos: x.motivos_rejeicao
   }));
-  const dadosLote = { origem_dados: csv, total_avaliados: avaliados.length, meta_semanal_brl: meta, descartados };
+  const dadosLote = { origem_dados: csv, total_avaliados: avaliados.length, meta_mensal_brl: meta, descartados };
   if (!aprovados.length) {
     return { ...dadosLote, status: "REPROVADO", pronto_para_publicacao: false, resumo: "Nenhum candidato passou na triagem." };
   }

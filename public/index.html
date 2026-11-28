@@ -20,7 +20,7 @@
 <body>
   <main>
     <h1>Sistema ML Kits — Automação</h1>
-    <p id="meta">Meta de R$ 1.000 por semana · Validação pelo Gatekeeper</p>
+    <p id="meta">Meta de R$ 1.000 por mês · Validação pelo Gatekeeper</p>
     <button id="btnRodar" type="button">Rodar Agora</button>
     <div id="status" class="status" role="status">Aguardando execução</div>
     <div id="saida" class="box" aria-busy="false">O resultado da rodada aparece aqui.</div>
@@ -46,7 +46,7 @@
         status.classList.toggle("erro", dados.status === "REPROVADO");
         saida.textContent = dados.resumo;
         const moeda = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 });
-        meta.textContent = `Meta de ${moeda.format(dados.meta_semanal_brl)} por semana · Validação pelo Gatekeeper`;
+        meta.textContent = `Meta de ${moeda.format(dados.meta_mensal_brl)} por mês · Validação pelo Gatekeeper`;
       } catch (erro) {
         status.classList.add("erro");
         status.textContent = "Erro ao executar a rodada";

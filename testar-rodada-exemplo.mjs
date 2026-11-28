@@ -16,7 +16,7 @@ const kitExemplo = {
   rodada_id: RODADA_ID,
   candidato_id: "cand-01",
   gerado_em: agora,
-  meta_semanal_brl: 1000,
+  meta_mensal_brl: 1000,
   produto: {
     nome: "Bobina Etiqueta Térmica 50x30mm Compatível Niimbot B1 (Kit 3 Rolos)",
     tipo: "consumivel_reposicao",
@@ -115,7 +115,7 @@ const estadoInicialOuAtual = fs.existsSync(ESTADO_PATH)
   : {
       versao_schema: "1.0.0",
       modo_execucao: "AUTOMATICO_COM_GATEKEEPER",
-      meta_semanal_brl: 1000,
+      meta_mensal_brl: 1000,
       corte_score_minimo: 75,
       atualizado_em: agora,
       rodada_ativa: null,
@@ -123,7 +123,8 @@ const estadoInicialOuAtual = fs.existsSync(ESTADO_PATH)
     };
 
 estadoInicialOuAtual.modo_execucao = "AUTOMATICO_COM_GATEKEEPER";
-estadoInicialOuAtual.meta_semanal_brl = estadoInicialOuAtual.meta_semanal_brl ?? 1000;
+estadoInicialOuAtual.meta_mensal_brl = estadoInicialOuAtual.meta_mensal_brl ?? estadoInicialOuAtual.meta_semanal_brl ?? 1000;
+delete estadoInicialOuAtual.meta_semanal_brl;
 estadoInicialOuAtual.corte_score_minimo = estadoInicialOuAtual.corte_score_minimo ?? 75;
 estadoInicialOuAtual.atualizado_em = agora;
 estadoInicialOuAtual.rodada_ativa = {

@@ -1,6 +1,6 @@
 # Prompt Mestre 5.0 · Mercado Livre e Morphix
 
-Objetivo de referência: atingir R$ 1.000 por semana em comissões aprovadas como afiliado do Mercado Livre. Priorize itens do Ganhos Extras, reposições recorrentes e oportunidades de Campanha Exclusiva. O trabalho avança por etapas portáteis até uma única revisão antes da postagem.
+Objetivo de referência: atingir R$ 1.000 por mês em comissões aprovadas como afiliado do Mercado Livre. Priorize itens do Ganhos Extras, reposições recorrentes e oportunidades de Campanha Exclusiva. O trabalho avança por etapas portáteis até uma única revisão antes da postagem.
 
 ## Papéis e ordem de execução
 
@@ -27,7 +27,7 @@ Use uma subpasta por rodada em `saidas/<id-da-rodada>/`, por exemplo `saidas/202
 {
   "versao": 1,
   "rodada": "2026-11-26-compressores",
-  "meta_semanal_brl": 1000,
+  "meta_mensal_brl": 1000,
   "produto": null,
   "status": "em_andamento",
   "etapa_concluida": 0,
@@ -49,4 +49,4 @@ Solicite aprovação de postagem ao apresentar a revisão da rodada, com o produ
 
 ## Prompt de bolso
 
-> Execute o Prompt Mestre 5.0 do Mercado Livre. Meta de R$ 1.000/semana, score ≥ 75, filtro anti-modinha, oferta elegível e dor de compra verificada. Leia o SYSTEM_CORE.md, a skill da próxima etapa e o estado da rodada. Salve o Markdown e o estado atualizado. Siga até o Kit Replicável e pare para revisão antes de publicar.
+> Execute o Prompt Mestre 5.0 do Mercado Livre. Meta de R$ 1.000/mês, score ≥ 75, filtro anti-modinha, oferta elegível e dor de compra verificada. Leia o SYSTEM_CORE.md, a skill da próxima etapa e o estado da rodada. Salve o Markdown e o estado atualizado. Siga até o Kit Replicável e pare para revisão antes de publicar.

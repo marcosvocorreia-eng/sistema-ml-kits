@@ -67,7 +67,7 @@
     "candidato_id": "cand-01"
   },
   "atualizado_em": "2026-11-26T19:59:55.762Z",
-  "meta_semanal_brl": 1000,
+  "meta_mensal_brl": 1000,
   "triagem_lote": {
     "arquivo_origem": "entradas\\candidatos.csv",
     "processado_em": "2026-11-26T19:39:40.294Z",
