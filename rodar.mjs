@@ -9,6 +9,17 @@ const root = raizes.find(dir => fs.existsSync(path.join(dir, "estado.json"))) ??
 const aviso = "Este é um link de afiliado. Posso receber comissão pela compra.";
 const confirmarOferta = "Identifique o anúncio exato e confirme a elegibilidade e o link de afiliado na Central.";
 
+function estimarVendasMes(meta, comissaoUnidade) {
+  const comissao = Number(comissaoUnidade);
+  if (!Number.isFinite(comissao) || comissao <= 0 || !Number.isFinite(Number(meta)) || Number(meta) <= 0) return null;
+  const vendas = Math.ceil(Number(meta) / comissao);
+  const brl = (valor, casas) => `R$ ${valor.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas })}`;
+  return {
+    vendas_mes: vendas, meta_mensal_brl: Number(meta), comissao_unidade_brl: comissao,
+    texto: `Para atingir ${brl(Number(meta), 0)}/mês com ${brl(comissao, 2)} de comissão por venda, seriam necessárias ${vendas} vendas no mês.`
+  };
+}
+
 function lerJson(arquivo) {
   return JSON.parse(fs.readFileSync(arquivo, "utf8"));
 }
@@ -128,16 +139,18 @@ export function rodar() {
     tentativas_autocorrecao: kit.gatekeeper?.tentativas_autocorrecao ?? 0,
     motivos: [...resultado.erros, ...bloqueios], validado_em: agora
   };
+  const estimativa = estimarVendasMes(meta, kit.produto?.ganho_unidade_brl);
   const resumo = [
     `Rodada ${kit.rodada_id} · ${checkpoint ? "Kit salvo reutilizado" : "Rascunho gerado para prévia"}`,
     `${kit.produto.nome} · score preliminar ${candidato.score_preliminar}/100`,
     `${avaliados.length} candidatos avaliados · ${descartados.length} descartados`,
     `Validação ${status} · Render ${kit.operacao_execucao.render_morphix} · Publicação ${kit.operacao_execucao.publicacao}`,
+    ...(estimativa ? [estimativa.texto] : []),
     ...kit.gatekeeper.motivos.map(motivo => `- ${motivo}`),
     "", "Gancho 0–3 s", kit.video_morphix.gancho_principal_0_3s,
     "", "Prompt Morphix", kit.video_morphix.prompt_morphix,
     "", "Campanha Exclusiva · rascunho", kit.oferta_e_campanha_ml.mensagem_campanha_exclusiva,
     "", "Distribuição", ...Object.values(kit.distribuicao_multicanal)
   ].join("\n");
-  return { ...dadosLote, rodada_id: kit.rodada_id, status, pronto_para_publicacao: pronto, operacao_execucao: kit.operacao_execucao, kit, resumo };
+  return { ...dadosLote, rodada_id: kit.rodada_id, status, pronto_para_publicacao: pronto, operacao_execucao: kit.operacao_execucao, estimativa_meta: estimativa, kit, resumo };
 }
